@@ -62,5 +62,7 @@ Definition: deals with responsibilities and communication between objects.
 - used to avoid special if blocks for do nothing code
 
 References:
+
 • https://www.oodesign.com
+
 • https://www.tutorialspoint.com/design_pattern
