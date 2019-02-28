@@ -29,4 +29,4 @@ Definition: Deals with instantiation of objects
 
 
 Reference:
- https://www.google.com/amp/s/www.oodesign.com/amp/
+ https://www.oodesign.com/
