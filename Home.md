@@ -1,6 +1,6 @@
 **Welcome to the design-pattern-demo wiki!**
 
-This is a compilation of design patterns written in Java
+This project serves as a reference for the different design patterns written in Java found in various websites.
 
 Credits to:
 
