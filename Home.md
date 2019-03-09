@@ -7,3 +7,4 @@ Credits to:
 * https://www.javatpoint.com/
 * https://www.oodesign.com/
 * https://www.tutorialspoint.com/design_pattern/
+* https://java-design-patterns.com/patterns/
