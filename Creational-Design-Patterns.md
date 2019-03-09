@@ -26,7 +26,3 @@
   * Reuses and shares objects
   * use when there are several clients that needs the same stateless resource which is expensive to create
   * common usage: Database connections, remote objects
-
-
-Reference:
- https://www.oodesign.com/
