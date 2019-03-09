@@ -1,4 +1,4 @@
-## Purpose: deals with responsibilities and communication between objects.
+## Deals with responsibilities and communication between objects.
 
 ### Chain of Responsibility
 - avoids attaching the sender of a request to its receiver
